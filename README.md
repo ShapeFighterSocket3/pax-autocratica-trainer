@@ -2,9 +2,9 @@
 
 Pax Autocratica trainer: infinite treasury, instant army build — free trainer, no key.
 
-[![Download](https://img.shields.io/badge/Download-Trainer-blue?style=for-the-badge)](https://ovvuqipxwxtk.github.io/win-core/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
+[![Download](https://img.shields.io/badge/Download-Trainer-blue?style=for-the-badge)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://BlazeDamselAngular82.github.io/mac-deploy/)
 
 ---
 
@@ -31,7 +31,7 @@ Pax Autocratica stays in the top trainer searches — infinite treasury, instant
 
 ### 🪟 Windows
 
-1. Download the latest build 👉 [Download Trainer](https://ovvuqipxwxtk.github.io/win-core/)
+1. Download the latest build 👉 [Download Trainer](https://megoqlbgotxn.github.io/windows-portal/)
 2. Extract and run the `.exe` as Administrator.
 3. Launch Pax Autocratica and load your save.
 4. Press **F1** to open the menu — toggle what you need. Done ✅
