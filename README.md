@@ -2,9 +2,9 @@
 
 Pax Autocratica trainer: infinite treasury, instant army build — free trainer, no key.
 
-[![Download](https://img.shields.io/badge/Download-Trainer-blue?style=for-the-badge)](https://Stratumthroughtrenchio.github.io/windows-asset/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://Stratumthroughtrenchio.github.io/windows-asset/)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Stratumthroughtrenchio.github.io/macos-asset/)
+[![Download](https://img.shields.io/badge/Download-Trainer-blue?style=for-the-badge)](https://Brickwithinvalley.github.io/win-files/)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://Brickwithinvalley.github.io/win-files/)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Brickwithinvalley.github.io/mac-files/)
 
 ---
 
@@ -31,7 +31,7 @@ Pax Autocratica stays in the top trainer searches — infinite treasury, instant
 
 ### 🪟 Windows
 
-1. Download the latest build 👉 [Download Trainer](https://Stratumthroughtrenchio.github.io/windows-asset/)
+1. Download the latest build 👉 [Download Trainer](https://Brickwithinvalley.github.io/win-files/)
 2. Extract and run the `.exe` as Administrator.
 3. Launch Pax Autocratica and load your save.
 4. Press **F1** to open the menu — toggle what you need. Done ✅
